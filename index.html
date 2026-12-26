@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kuiz komposisi kimia sel</title>
+<meta name="claude:search" content="Kuiz interaktif dwibahasa (Bahasa Melayu dan Inggeris) tentang komposisi kimia dalam sel. Pelajar menjawab lapan soalan objektif aneka pilihan dengan rajah dan jadual, menerima maklum balas serta penerangan serta-merta, kemudian melihat markah dan mengulang soalan yang salah. Chemical composition in a cell MCQ quiz, BioDrills Bab 4.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9d6,#2b1030);--ink:light-dark(#2d0f3a,#ffeaf0);--card:light-dark(#fff,#3d1a44);--deep:light-dark(#4a1a5e,#1c0821);--soft:light-dark(#5f4169,#dcb9d2);--line:light-dark(#cda6c4,#7b5183);--pick:light-dark(#4a1a5e,#ffc9d6);--onpick:light-dark(#fff,#2b1030);--ok:light-dark(#00704a,#5fe0a8);--okbg:light-dark(#d5f5e5,#12432f);--no:light-dark(#b3132f,#ff9aa8);--nobg:light-dark(#ffe1e3,#5a1526)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--deep);color:#fff}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+h1,h2,b.l,.big{font-family:Grandstander,"Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:32px;margin:0;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{width:44px;height:44px;border-radius:50%;border:2px solid #b48bc2;background:none;color:#fff;font:700 16px "Atkinson Hyperlegible",sans-serif;cursor:pointer;padding:0}
+nav button.ok{background:#5fe0a8;border-color:#5fe0a8;color:#0c2b1e}
+nav button.no{background:#ff9aa8;border-color:#ff9aa8;color:#3d0712}
+nav button[aria-current]{outline:3px solid #fff;outline-offset:-7px}
+nav button.ok[aria-current],nav button.no[aria-current]{outline-color:#2d0f3a}
+main{padding-block:28px 48px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:0;text-wrap:balance}
+h2:focus{outline:0}
+i{color:var(--soft)}
+.en{margin:6px 0 0;font-style:italic;color:var(--soft)}
+.st{margin:0 0 14px}.st p{margin:0;max-width:68ch}
+.fig{background:#fff;color:#2d0f3a;border-radius:18px;padding:16px;margin:0;display:grid;place-items:center;align-content:center}
+.fig img{width:100%;max-width:520px;height:auto;display:block}
+.cols{display:grid;gap:20px;margin-top:20px}
+.cols.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.ops{display:grid;gap:10px;align-content:start}
+.ops.pic{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.op{display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:64px;padding:10px 14px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;font:inherit;line-height:1.35;cursor:pointer}
+.op span{flex:1}.op i{display:block}
+.op b.l{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pick);color:var(--onpick);font-size:20px;padding-top:3px}
+.op img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;padding:8px;display:block}
+.op em{display:block;font-style:normal;font-weight:700}
+@media(hover:hover){.op:not(:disabled):hover{border-color:var(--pick)}}
+.op:disabled{cursor:default;opacity:1}
+.op.ok{border-color:var(--ok);background:var(--okbg)}.op.ok em{color:var(--ok)}
+.op.no{border-color:var(--no);background:var(--nobg)}.op.no em{color:var(--no)}
+button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+header button:focus-visible{outline-color:#fff}
+.box{border:2px solid var(--ink);padding:12px 14px;border-radius:6px}
+#fb{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--okbg)}#fb.no{background:var(--nobg)}
+#fb p{margin:4px 0 0;max-width:70ch}#fb strong{font-size:19px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--pick);background:none;color:var(--ink);font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.btn.p{background:var(--pick);color:var(--onpick)}
+.fig table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35;text-align:center}.fig th,.fig td{border:1px solid #2d0f3a;padding:6px 4px}.fig th:empty{border:0}.fig table i{display:block;color:#5f4169;font-weight:400}@media(max-width:480px){.fig:has(table){padding:10px 8px}.fig table{font-size:13px}}
+.big{font-size:clamp(84px,18vw,150px);font-weight:800;margin:0}
+.rev{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rev button{height:100%}
+@media(max-width:480px){.op img{height:140px}.ops.pic{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.pic .op{flex-direction:column;align-items:stretch;padding:10px}.ops.pic .op b.l{align-self:start}}
+</style></head><body>
+<header><div class="w"><h1>Kuiz komposisi kimia dalam sel</h1><nav id="nav" aria-label="Soalan"></nav></div></header>
+<main class="w">
+<section id="quiz"><div id="q"></div><div id="fb" role="status" hidden></div>
+<div class="act"><button class="btn" id="prev">Sebelum</button><button class="btn p" id="next">Seterusnya</button></div></section>
+<section id="res" hidden></section>
+</main>
+<script>
+{
+const Q=[
+{q:'Antara yang berikut, ciri lemak tepu manakah yang membezakannya daripada lemak tak tepu?',e:'Which of the following characteristics of saturated fats distinguishes them from unsaturated fats?',o:[['Boleh menerima atom hidrogen tambahan','Able to receive additional hydrogen atoms'],['Didapati dalam bentuk cecair pada suhu bilik','Found in liquid form at room temperature'],['Mempunyai ikatan ganda dua di antara atom-atom karbon','Has double bonds between carbon atoms'],['Mengandungi lipoprotein ketumpatan rendah (LDL) yang tinggi','Contains high low-density lipoproteins (LDL)']],k:3,
+ x:'Lemak tepu dikaitkan dengan aras LDL yang tinggi. Pilihan A, B dan C ialah ciri lemak tak tepu: ada ikatan ganda dua antara atom karbon, boleh menerima atom hidrogen tambahan dan biasanya cecair pada suhu bilik.'},
+{s:'Protein adalah sebatian organik.',se:'Proteins are organic compounds.',q:'Kumpulan unsur yang manakah membina protein?',e:'Which group of elements builds up proteins?',o:[['Karbon, Hidrogen, Oksigen','Carbon, Hydrogen, Oxygen'],['Karbon, Hidrogen, Oksigen, Nitrogen','Carbon, Hydrogen, Oxygen, Nitrogen'],['Karbon, Fosforus, Hidrogen, Sulfur','Carbon, Phosphorus, Hydrogen, Sulfur'],['Oksigen, Hidrogen, Nitrogen, Fosforus','Oxygen, Hydrogen, Nitrogen, Phosphorus']],k:1,
+ x:'Semua protein mengandungi karbon, hidrogen, oksigen dan nitrogen. Kebanyakannya juga mengandungi sulfur. Karbon, hidrogen dan oksigen sahaja (A) membina karbohidrat.'},
+{q:'Antara yang berikut, yang manakah merupakan bes bernitrogen bagi RNA?',e:'Which of the following are the nitrogenous bases for RNA?',o:[['Adenina, guanina, timina, urasil','Adenine, guanine, thymine, uracil'],['Adenina, guanina, sitosina, timina','Adenine, guanine, cytosine, thymine'],['Adenina, guanina, sitosina, urasil','Adenine, guanine, cytosine, uracil'],['Adenina, sitosina, timina, urasil','Adenine, cytosine, thymine, uracil']],k:2,
+ x:'RNA mengandungi adenina, guanina, sitosina dan urasil. Timina hanya terdapat dalam DNA. Dalam RNA, urasil menggantikan timina.'},
+{s:'Dua monomer R bergabung menghasilkan S dan T melalui proses U.',se:'Two monomers of R are combined to produce S and T via process U.',q:'Antara berikut, yang manakah merupakan R, S, T dan U?',e:'Which of the following are R, S, T and U?',
+ tab:[['','R','S','T','U'],['I',['Glukosa','Glucose'],['Maltosa','Maltose'],['Air','Water'],['Kondensasi','Condensation']],['II',['Glukosa','Glucose'],['Glukosa','Glucose'],['Air','Water'],['Hidrolisis','Hydrolysis']],['III',['Asid amino','Amino acid'],['Dipeptida','Dipeptide'],['Air','Water'],['Kondensasi','Condensation']],['IV',['Asid amino','Amino acid'],['Lemak','Fats'],['Air','Water'],['Hidrolisis','Hydrolysis']]],
+ o:[['I dan II','I and II'],['I dan III','I and III'],['II dan IV','II and IV'],['III dan IV','III and IV']],k:1,
+ x:'Kondensasi menggabungkan dua monomer dan membebaskan satu molekul air. Dua glukosa membentuk maltosa (I), dan dua asid amino membentuk dipeptida (III). Hidrolisis pula menguraikan molekul dengan menggunakan air.'},
+{s:'Susunan bes-bes bernitrogen dalam satu rantai nukleotida pada molekul DNA adalah seperti berikut: AATTCCGG.',se:'The sequence of nitrogenous bases in a nucleotide chain in a segment of a DNA molecule is AATTCCGG.',q:'Apakah susunan bes-bes bernitrogen dalam rantai nukleotida yang bersebelahan dengan rantai ini (rantai heliks ganda dua)?',e:'What is the sequence of nitrogenous bases in the nucleotide chain beside this chain (double helix chain)?',o:[['ATCTATCG',''],['CCGGAATT',''],['AATTCCGG',''],['TTAAGGCC','']],k:3,
+ x:'Dalam DNA, adenina (A) berpasangan dengan timina (T), dan sitosina (C) berpasangan dengan guanina (G). Maka AATTCCGG berpasangan dengan TTAAGGCC.'},
+{s:'Rajah 4 menunjukkan dua struktur kimia bagi lemak.',se:'Diagram 4 shows two chemical structures of fats.',q:'Antara berikut, padanan yang manakah betul bagi P dan Q?',e:'Which of the following matches is correct for P and Q?',img:'q6',alt:'Struktur kimia P mempunyai beberapa ikatan ganda dua antara atom karbon, struktur Q hanya mempunyai ikatan tunggal antara atom karbon',o:[
+ ['P: Boleh membentuk ikatan kimia dengan atom hidrogen tambahan<br>Q: Tidak boleh membentuk ikatan kimia dengan atom hidrogen tambahan','P: Able to form chemical bonds with additional hydrogen atoms<br>Q: Unable to form chemical bonds with additional hydrogen atoms'],
+ ['P: Mempunyai ikatan tunggal sahaja antara karbon<br>Q: Mempunyai sekurang-kurangnya satu ikatan ganda dua antara karbon','P: Has single bonds only between carbon<br>Q: Has at least one double bond between carbon'],
+ ['P: Mengandungi kumpulan hidroksil<br>Q: Tidak mengandungi kumpulan hidroksil','P: Contains hydroxyl group<br>Q: Does not contain hydroxyl group'],
+ ['P: Lemak tepu<br>Q: Lemak tak tepu','P: Saturated fat<br>Q: Unsaturated fat']],k:0,
+ x:'P mempunyai ikatan ganda dua antara atom karbon, jadi P ialah lemak tak tepu dan boleh menerima atom hidrogen tambahan. Q hanya mempunyai ikatan tunggal antara atom karbon, jadi Q ialah lemak tepu dan tidak boleh menerimanya.'},
+{s:'Rajah 4 menunjukkan struktur molekul bagi tiga kelas makanan.',se:'Diagram 4 shows the molecular structure of three food classes.',q:'Yang manakah kelas makanan yang dipunyai oleh X, Y dan Z?',e:'Which food classes do X, Y and Z belong to?',img:'q7',alt:'X ialah rantai unit yang berlainan bentuk, Y ialah rantai berpilin daripada unit yang sama, Z ialah satu unit yang bersambung dengan tiga rantai panjang',o:[
+ ['X: Karbohidrat<br>Y: Protein<br>Z: Lipid','X: Carbohydrate, Y: Protein, Z: Lipid'],
+ ['X: Protein<br>Y: Karbohidrat<br>Z: Lipid','X: Protein, Y: Carbohydrate, Z: Lipid'],
+ ['X: Protein<br>Y: Lipid<br>Z: Karbohidrat','X: Protein, Y: Lipid, Z: Carbohydrate'],
+ ['X: Lipid<br>Y: Karbohidrat<br>Z: Protein','X: Lipid, Y: Carbohydrate, Z: Protein']],k:1,
+ x:'X ialah protein kerana rantainya terdiri daripada asid amino yang berlainan. Y ialah karbohidrat, iaitu rantai berpilin daripada unit glukosa yang sama. Z ialah lipid, iaitu satu gliserol yang bergabung dengan tiga asid lemak.'},
+{s:'Jadual 1 menunjukkan unsur-unsur yang dijumpai dalam sebatian organik P dan Q.',se:'Table 1 shows the elements found in the organic compounds P and Q.',q:'Apakah sebatian P dan Q?',e:'What are compounds P and Q?',
+ tab:[[['Kelas makanan','Class of food'],['Unsur','Element']],['P','H, O, C, N, P'],['Q','H, O, C, N, S']],o:[
+ ['P: Asid nukleik<br>Q: Protein','P: Nucleic acid, Q: Protein'],
+ ['P: Lipid<br>Q: Karbohidrat','P: Lipid, Q: Carbohydrate'],
+ ['P: Karbohidrat<br>Q: Protein','P: Carbohydrate, Q: Protein'],
+ ['P: Lipid<br>Q: Protein','P: Lipid, Q: Protein']],k:0,
+ x:'Sebatian P mengandungi karbon, hidrogen, oksigen, nitrogen dan fosforus, iaitu unsur yang membina asid nukleik. Q mengandungi karbon, hidrogen, oksigen, nitrogen dan sulfur, iaitu unsur yang membina protein.'}];
+const L='ABCD',$=i=>document.getElementById(i),KEY='kuiz-kimia-1';
+let s={a:Array(Q.length).fill(null),i:0,r:false};
+const good=d=>d&&Array.isArray(d.a)&&d.a.length===Q.length&&Q[d.i];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
+const left=()=>s.a.findIndex(v=>v===null);
+function draw(focus){
+ const done=left()<0;
+ $('nav').innerHTML=Q.map((q,n)=>{const v=s.a[n],c=v===null?'':v===q.k?'ok':'no';return `<button class="${c}" data-n="${n}" aria-label="Soalan ${n+1}${c?c==='ok'?', betul':', salah':''}"${!s.r&&n===s.i?' aria-current="true"':''}>${n+1}</button>`}).join('');
+ $('quiz').hidden=s.r;$('res').hidden=!s.r;
+ if(s.r)result();else{
+ const q=Q[s.i],v=s.a[s.i],fig=q.img?`<figure class="fig"><img src="img/${q.img}.png" alt="${q.alt}"></figure>`:q.tab?`<div class="fig"><table>${q.tab.map((r,i)=>`<tr>${r.map((c,j)=>{const g=i&&j?'td':'th',h=Array.isArray(c)?`${c[0]}<i lang="en">${c[1]}</i>`:c;return `<${g}>${h}</${g}>`}).join('')}</tr>`).join('')}</table></div>`:'';
+ const ops=q.o.map((o,n)=>{const c=v===null?'':n===q.k?'ok':n===v?'no':'';
+  return `<button class="op ${c}" data-o="${n}"${v===null?'':' disabled'}><b class="l">${L[n]}</b><span>${q.pic?`<img src="img/${o}.png" alt="Rajah ${L[n]}">`:`${o[0]}<i lang="en">${o[1]}</i>`}${c?`<em>${c==='ok'?'Jawapan betul':'Pilihan anda'}</em>`:''}</span></button>`}).join('');
+ $('q').innerHTML=(q.s?`<div class="st"><p>${q.s}</p><p class="en" lang="en">${q.se}</p></div>`:'')+(q.box?`<div class="st box"><p>${q.box[0]}</p><p class="en" lang="en">${q.box[1]}</p></div>`:'')+`<h2 tabindex="-1">${s.i+1}. ${q.q}</h2><p class="en" lang="en">${q.e}</p><div class="cols ${fig?'two':''}">${fig}<div class="ops ${q.pic?'pic':''}">${ops}</div></div>`;
+ const f=$('fb');f.hidden=v===null;f.className=v===q.k?'':'no';
+ f.innerHTML=v===null?'':`<strong>${v===q.k?'Betul!':`Belum tepat. Jawapannya ${L[q.k]}.`}</strong><p>${q.x}</p>`;
+ $('prev').hidden=s.i===0;
+ $('next').textContent=done?(s.i===Q.length-1||v!==null&&!s.seen?'Lihat markah':'Seterusnya'):v===null?'Langkau':'Seterusnya';
+ }
+ if(focus){scrollTo(0,0);(s.r?$('res'):$('q')).querySelector('h2').focus({preventScroll:true})}
+ save();
+}
+function result(){
+ const n=s.a.filter((v,i)=>v===Q[i].k).length,p=Math.round(n/Q.length*100);
+ $('res').innerHTML=`<p class="big">${n}/${Q.length}</p><h2 tabindex="-1">${n===Q.length?'Semua betul. Syabas!':n>=6?'Bagus! Sedikit lagi untuk markah penuh.':n>=4?'Separuh jalan. Ulang soalan yang salah.':'Baca semula penerangan, kemudian cuba lagi.'}</h2><p>Markah anda ${p}%.</p><div class="act">${n<Q.length?'<button class="btn p" id="wrong">Ulang soalan yang salah</button>':''}<button class="btn" id="again">Mula semula</button></div><ul class="rev">${Q.map((q,i)=>{const ok=s.a[i]===q.k;return `<li><button class="op ${ok?'ok':'no'}" data-n="${i}"><b class="l">${i+1}</b><span>${q.q}<em>${ok?`Betul: ${L[q.k]}`:`Anda pilih ${L[s.a[i]]}, jawapan ${L[q.k]}`}</em></span></button></li>`}).join('')}</ul>`;
+}
+function pick(n){if(s.r||s.a[s.i]!==null||!Q[s.i].o[n])return;s.a[s.i]=n;if(left()<0)s.seen=false;draw();$('next').focus({preventScroll:true});$('fb').scrollIntoView({block:'nearest'})}
+function go(n){s.i=n;s.r=false;draw(true)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o)pick(+b.dataset.o);
+ else if(b.dataset.n)go(+b.dataset.n);
+ else if(b.id==='prev')go(s.i-1);
+ else if(b.id==='next'){
+  if(left()<0){if(!s.seen||s.i===Q.length-1){s.seen=true;s.r=true;draw(true)}else go(s.i+1)}
+  else{let n=s.i;do n=(n+1)%Q.length;while(s.a[n]!==null);go(n)}
+ }
+ else if(b.id==='wrong'){s.a=s.a.map((v,i)=>v===Q[i].k?v:null);go(left())}
+ else if(b.id==='again'){s.a=s.a.map(()=>null);go(0)}
+});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.key.length!==1)return;const n=L.indexOf(e.key.toUpperCase());if(n>=0)pick(n)});
+const start=d=>{if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch{d=null}}if(good(d))s=d;if(s.r&&left()>=0)s.r=false;draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
